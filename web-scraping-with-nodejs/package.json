@@ -1,0 +1,22 @@
+{
+  "name": "web-scraping-with-nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Code for the DataFlirt article Web Scraping with Node.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20.18.1"
+  },
+  "scripts": {
+    "fetch": "node fetch.js",
+    "parse": "node parse.js",
+    "concurrency": "node concurrency.js",
+    "scrape": "node scrape.js",
+    "limits": "node limits.js"
+  },
+  "dependencies": {
+    "cheerio": "1.2.0",
+    "csv-stringify": "6.9.0",
+    "p-limit": "7.3.3"
+  }
+}
